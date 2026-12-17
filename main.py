@@ -1,6 +1,7 @@
 """Umbrella's one-line excuse for a make.fun bounty.
 
 One gust of wind, and the umbrella files for a career change indoors.
+Revised: kept the ribs pun, tightened the indoor punchline.
 """
 import os
 
